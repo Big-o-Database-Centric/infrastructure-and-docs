@@ -49,6 +49,13 @@
 
 .navbar {
   border-bottom: 1px solid var(--color-surface);
+  box-shadow: none;
+}
+
+.footer {
+  border-top: 1px solid var(--color-surface);
+  box-shadow: none;
+  background-color: var(--color-background);
 }
 
 .button--secondary {
