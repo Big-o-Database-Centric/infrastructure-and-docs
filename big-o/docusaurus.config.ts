@@ -7,7 +7,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Big-O',
   tagline: 'Making Databases Big & Cool',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/big-o-logo.png',
+  titleDelimiter: '-',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -65,14 +66,14 @@ const config: Config = {
       title: 'Big-O',
       logo: {
         alt: 'Big-O Logo',
-        src: 'img/logo.svg',
+        src: 'img/big-o-logo.png',
       },
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Explorar',
         },
         {
           href: 'https://github.com/orgs/Big-o-Database-Centric/repositories',

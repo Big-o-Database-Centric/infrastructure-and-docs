@@ -20,8 +20,8 @@ function HomepageHeader() {
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
-            to="/docs/intro">
-            Get Started with Big-O
+            to="/docs/introduccion">
+            Comenzar con Big-O
           </Link>
         </div>
       </div>
@@ -33,8 +33,8 @@ export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      title=""
+      description="Plataforma de servicios de bases de datos para el ecosistema Big-O">
       <HomepageHeader />
       <main>
         <HomepageFeatures />
