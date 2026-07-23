@@ -4,27 +4,62 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+/* Geist font is often self-hosted or available via specific CDN,
+   if not available, it will fall back to Inter */
+
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  /* Color Palette */
+  --color-primary: #0DF0FF;
+  --color-background: #0A0E14;
+  --color-surface: #1E293B;
+  --color-text: #CBD5E1;
+
+  --ifm-color-primary: var(--color-primary);
+  --ifm-color-primary-dark: #00d9e6;
+  --ifm-color-primary-darker: #00cad6;
+  --ifm-color-primary-darkest: #00a7b0;
+  --ifm-color-primary-light: #40f4ff;
+  --ifm-color-primary-lighter: #5df6ff;
+  --ifm-color-primary-lightest: #b0fbff;
+
+  --ifm-background-color: var(--color-background);
+  --ifm-navbar-background-color: var(--color-background);
+  --ifm-footer-background-color: var(--color-background);
+  --ifm-card-background-color: var(--color-surface);
+  
+  --ifm-font-color-base: var(--color-text);
+  --ifm-heading-color: #ffffff;
+  
+  --ifm-font-family-base: 'Geist', 'Inter', system-ui, -apple-system, sans-serif;
+  --ifm-font-family-monospace: 'JetBrains Mono', monospace;
+  
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(13, 240, 255, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: var(--color-primary);
+  --ifm-background-color: var(--color-background);
+  --ifm-navbar-background-color: var(--color-background);
+  --ifm-footer-background-color: var(--color-background);
+  --ifm-card-background-color: var(--color-surface);
+}
+
+.navbar {
+  border-bottom: 1px solid var(--color-surface);
+}
+
+.button--secondary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-background);
+  font-weight: bold;
+}
+
+.button--secondary:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: var(--color-background);
 }

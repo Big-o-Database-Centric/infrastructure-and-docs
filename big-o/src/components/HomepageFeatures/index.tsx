@@ -11,32 +11,32 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
+    title: 'Rendimiento a Gran Escala',
+    Svg: require('@site/static/img/db-icon.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Optimizado para manejar peticiones masivas con latencia mínima, 
+        garantizando que tu Big-O sea siempre rápido y confiable.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
+    title: 'Seguridad Robusta',
+    Svg: require('@site/static/img/security-icon.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        Implementamos los estándares más altos de encriptación y control de acceso 
+        para proteger tus datos más valiosos contra cualquier amenaza.
       </>
     ),
   },
   {
-    title: 'Powered by React',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
+    title: 'Arquitectura Cloud-Native',
+    Svg: require('@site/static/img/cloud-icon.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Diseñado para escalar dinámicamente en entornos de nube, 
+        facilitando la expansión de tus bases de datos sin ninguna fricción.
       </>
     ),
   },
